@@ -1,0 +1,294 @@
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 815px;
+  background: radial-gradient(circle at center, #161615 0%, #1c1a19 70%, #a01919 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 100px;
+}
+
+.hero .ice {
+  position: absolute;
+  width: 600px;
+  height: auto;
+  top: 160px;
+  left: 750px;
+  z-index: 3;
+  transform: translateX(-50%);
+}
+
+.hero h2 {
+  position: absolute;
+  font-family: "Rowdies", sans-serif;
+  font-size: 150px;
+  color: #764d17;
+  z-index: 2;
+  top: 140px;
+}
+
+.hero-text h3 {
+  position: relative;
+  font-size: 36px;
+  font-family: "Rowdies", sans-serif;
+  color: #f3e1d2;
+  bottom: -210px;
+  right: 400px;
+}
+
+.hero-text p {
+  position: relative;
+  font-size: 18px;
+  line-height: 1.6;
+  font-family: 'Arial', sans-serif;
+  bottom: -180px;
+  width: 300px;
+  right: 400px;
+  color: #f0dbcb;
+}
+
+.cof {
+  position: absolute;
+  bottom: 90px;
+  width: 800px;
+  height: 800px;
+}
+
+.chat {
+  position: absolute;
+  left: 100px;
+  width: 200px;
+  height: 200px;
+  z-index: 5;
+}
+
+.chat1 {
+  position: absolute;
+  right: 100px;
+  bottom: 100px;
+  width: 200px;
+  height: 200px;
+  z-index: 5;
+}
+
+.chat2 {
+  position: absolute;
+  right: 100px;
+  top: 100px;
+  width: 200px;
+  height: 200px;
+  z-index: 5;
+}
+
+.overlay {
+  position: relative;
+  bottom: 500px;
+  left: 670px;
+}
+
+.hero h2,
+.ice {
+  will-change: transform, opacity;
+}
+
+/* ===========================
+   SECTION 1
+=========================== */
+.section1 {
+  background: linear-gradient(to bottom, #0b0b0b, #1d1c1c);
+  position: relative;
+  color: #f0e0d6;
+  width: 100vw;
+  height: 800px;
+}
+
+.section1-img {
+  position: relative;
+  top: 250px;
+  left: 100px;
+  width: 500px;
+}
+
+.section1-text {
+  position: absolute;
+  max-width: 500px;
+  color: #f5e2d5;
+  right: 100px;
+  top: 150px;
+}
+
+.section1-text h3 {
+  font-size: 40px;
+  font-family: "Rowdies", sans-serif;
+  color: #f3d6c3;
+  margin-bottom: 20px;
+}
+
+.section1-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: 'Arial', sans-serif;
+  color: #f0dbcb;
+}
+
+/* ===========================
+   SECTION 2  (FIXED)
+=========================== */
+.section2 {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding-top: 200px;
+  height: 900px;
+  width: 100vw;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(to bottom, #161514, #0c0c0c);
+}
+
+.flavor-card {
+  width: 280px;
+  height: 280px;
+  border-radius: 30px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.flavor-card h3 {
+  font-size: 24px;
+  color: #3a2a20;
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+}
+
+.flavor-card.pink {
+  background: linear-gradient(to bottom, #9d3030, #ffffff);
+}
+
+.flavor-card.brown {
+  background: linear-gradient(to bottom, #9c6a45, #f6eee4);
+}
+
+.flavor-card.green {
+  background: linear-gradient(to bottom, #b4d3a4, #f6f4ed);
+}
+
+.flavor-card .img {
+  width: 240px;
+  height: auto;
+  position: absolute;
+  top: -10px;
+  left: 20px;
+}
+
+/* ===========================
+   CURVES (NOW BELOW CONTENT)
+=========================== */
+.curve1,
+.curve2,
+.curve3 {
+  position: absolute;
+  width: 520px;
+  height: 370px;
+  border-radius: 0 100% 100% 0;
+  transform: rotate(-90deg);
+  transform-origin: top left;
+  z-index: 0;  /* ✔ FIX: send them behind gradient */
+}
+
+.curve1 {
+  background: linear-gradient(to bottom, #af2020, #793939);
+  top: 640px;
+  left: 80px;
+}
+
+.curve1 .straw {
+  position: absolute;
+  top: 20px;
+  left: 250px;
+  width: 300px;
+  height: 350px;
+}
+
+.curve1 h3 {
+  position: absolute;
+  font-size: 40px;
+  left: 20px;
+  top: -20px;
+}
+
+.curve1 .three {
+  position: absolute;
+  left: 20px;
+  top: -670px;
+  width: 530px;
+  height: 600px;
+  transform: rotate(-270deg);
+  transform-origin: left bottom;
+}
+
+.curve2 {
+  background: linear-gradient(to bottom, #c21a1a, #f6eee4);
+  top: 640px;
+  left: 530px;
+}
+
+.curve2 h3 {
+  position: absolute;
+  font-size: 40px;
+  left: 20px;
+  top: -30px;
+  z-index: 9;
+}
+
+.curve2 .c1 {
+  width: 320px;
+  height: 280px;
+  transform: rotate(-270deg);
+  position: absolute;
+  top: 50px;
+  left: 250px;
+}
+
+.curve2 .sweet {
+  z-index: 99;
+}
+
+.curve3 {
+  background: linear-gradient(to bottom, #313230, #f6f4ed);
+  top: 640px;
+  left: 1000px;
+}
+
+.curve3 h3 {
+  position: absolute;
+  font-size: 40px;
+  left: 20px;
+}
+
+.curve3 .wtf {
+  width: 320px;
+  height: 280px;
+  transform: rotate(-270deg);
+  position: absolute;
+  top: 50px;
+  left: 250px;
+}
+
+.curve3 .two {
+  position: absolute;
+  left: -580px;
+  top: -290px;
+  width: 530px;
+  height: 760px;
+  transform-origin: right bottom;
+  transform: rotate(-270deg);
+}
